@@ -2,8 +2,8 @@ JSONPath is a lightweight component that allows to find and extract relevant por
 
 You can read [more about it](http://goessner.net/articles/jsonpath).
 
-There are Wiki pages about usage and examples in [Javascript](http://code.google.com/p/jsonpath/wiki/Javascript) and [PHP](http://code.google.com/p/jsonpath/wiki/PHP).
+There are Wiki pages about usage and examples in [Javascript](Javascript) and [PHP](PHP).
 
-Extensive [test examples](http://jsonpath.googlecode.com/svn/trunk/tests/) are available for JSONPath.
+Extensive [test examples](http://github.com/mikeralphson/jsonpath/tests/) are available for JSONPath.
 
-A PHP helper class [JsonStore](http://code.google.com/p/jsonpath/wiki/JsonStore) allows read, write and delete operations on JSON structures.
+A PHP helper class [JsonStore](JsonStore) allows read, write and delete operations on JSON structures.
